@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">桌面时钟</string>
+    <string name="settings">设置</string>
+    <string name="focus_mode">专注模式</string>
+    <string name="statistics">统计</string>
+    <string name="clock_style">表盘样式</string>
+    <string name="background_theme">背景主题</string>
+    <string name="back">返回</string>
+    <string name="start">开始</string>
+    <string name="pause">暂停</string>
+    <string name="reset">重置</string>
+    <string name="today_focus">今日专注</string>
+    <string name="total_focus">总计专注</string>
+    <string name="recent_records">最近记录</string>
+    <string name="completed">已完成</string>
+    <string name="incomplete">未完成</string>
+    <string name="congratulations">恭喜完成！</string>
+    <string name="focus_duration">25分钟专注时间</string>
+    <string name="custom_background">自定义背景图片</string>
+    <string name="select_image">选择图片</string>
+    <string name="change_image">更换图片</string>
+    <string name="clear_image">清除图片</string>
+    <string name="image_selected">已选择图片</string>
+    <string name="dim_amount">图片明暗度</string>
+    <string name="bright">明亮</string>
+    <string name="dark">较暗</string>
+    <string name="dim_hint">提示：调整明暗度可以让时间更清晰</string>
+</resources>
